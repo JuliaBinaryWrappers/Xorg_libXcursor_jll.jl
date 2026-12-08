@@ -1,128 +1,128 @@
 [[Xorg_libXcursor]]
 arch = "aarch64"
-git-tree-sha1 = "1c7b99743540ff80b26d29eb5d4f012252b337d4"
+git-tree-sha1 = "003e03e3fdb19c2d64eac491d95f91740b5a5f81"
 libc = "glibc"
 os = "linux"
 
     [[Xorg_libXcursor.download]]
-    sha256 = "91a58931b3265d5efb6b545f15a2500cd65792fc2f62e42208a868f240529993"
-    url = "https://github.com/JuliaBinaryWrappers/Xorg_libXcursor_jll.jl/releases/download/Xorg_libXcursor-v1.2.4+0/Xorg_libXcursor.v1.2.4.aarch64-linux-gnu.tar.gz"
+    sha256 = "155c08c1595ca29eeb2bc93c7f2f51a7b832b457460ecf426681844e12ea3c03"
+    url = "https://github.com/JuliaBinaryWrappers/Xorg_libXcursor_jll.jl/releases/download/Xorg_libXcursor-v1.2.4+1/Xorg_libXcursor.v1.2.4.aarch64-linux-gnu.tar.gz"
 [[Xorg_libXcursor]]
 arch = "aarch64"
-git-tree-sha1 = "720adbbff27a79da31d6aeb29ac6a8d129d04284"
+git-tree-sha1 = "243a803e79779f3a00fd8000b20398abf16fb572"
 libc = "musl"
 os = "linux"
 
     [[Xorg_libXcursor.download]]
-    sha256 = "1b580f3fb4167be018ff87f01259f3a6c45ffd356cb8936883d03462ed73f449"
-    url = "https://github.com/JuliaBinaryWrappers/Xorg_libXcursor_jll.jl/releases/download/Xorg_libXcursor-v1.2.4+0/Xorg_libXcursor.v1.2.4.aarch64-linux-musl.tar.gz"
+    sha256 = "0d4ce88fbc47942ed51e9cc478fcaa94465750ba05586649e0bf2d4f1f8a4226"
+    url = "https://github.com/JuliaBinaryWrappers/Xorg_libXcursor_jll.jl/releases/download/Xorg_libXcursor-v1.2.4+1/Xorg_libXcursor.v1.2.4.aarch64-linux-musl.tar.gz"
 [[Xorg_libXcursor]]
 arch = "aarch64"
-git-tree-sha1 = "dde292f36a19407bf93239dc54cde1cecde07c9d"
+git-tree-sha1 = "e44c96e8265c8f1da3033767b55a3c037195e12f"
 os = "freebsd"
 
     [[Xorg_libXcursor.download]]
-    sha256 = "3473c13bdee8e86b7f49d6919c9b8c85437ee77d429f10f3c9cadd1d1551ba6f"
-    url = "https://github.com/JuliaBinaryWrappers/Xorg_libXcursor_jll.jl/releases/download/Xorg_libXcursor-v1.2.4+0/Xorg_libXcursor.v1.2.4.aarch64-unknown-freebsd.tar.gz"
+    sha256 = "ed0ba8d05e9dc57bea8b7d89d244ce2e79dfe17f803b49293013a57518c78046"
+    url = "https://github.com/JuliaBinaryWrappers/Xorg_libXcursor_jll.jl/releases/download/Xorg_libXcursor-v1.2.4+1/Xorg_libXcursor.v1.2.4.aarch64-unknown-freebsd.tar.gz"
 [[Xorg_libXcursor]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "5f25c8964ad8f907739ce636574bcd700979886c"
+git-tree-sha1 = "5d6e44df2409e43e66f4240cc246faac589543c2"
 libc = "glibc"
 os = "linux"
 
     [[Xorg_libXcursor.download]]
-    sha256 = "d51ddc7a81777abb106d394e589ba3fe0ddd3ed18c29475bf8686065c2f72b36"
-    url = "https://github.com/JuliaBinaryWrappers/Xorg_libXcursor_jll.jl/releases/download/Xorg_libXcursor-v1.2.4+0/Xorg_libXcursor.v1.2.4.armv6l-linux-gnueabihf.tar.gz"
+    sha256 = "c393fd5549ced1b75974152b0841f40b19ba3a098c00187ad145ae89ca47c5fa"
+    url = "https://github.com/JuliaBinaryWrappers/Xorg_libXcursor_jll.jl/releases/download/Xorg_libXcursor-v1.2.4+1/Xorg_libXcursor.v1.2.4.armv6l-linux-gnueabihf.tar.gz"
 [[Xorg_libXcursor]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "f9ec051bedcf5a3914306ece0ff58593ec996977"
+git-tree-sha1 = "2e52ee8a8c5c7d05bf02b2cdf43e22eae93c3ed9"
 libc = "musl"
 os = "linux"
 
     [[Xorg_libXcursor.download]]
-    sha256 = "282e7093449b70c02b98798f24919c48e4ef75722dd709b40f4fba077d74e105"
-    url = "https://github.com/JuliaBinaryWrappers/Xorg_libXcursor_jll.jl/releases/download/Xorg_libXcursor-v1.2.4+0/Xorg_libXcursor.v1.2.4.armv6l-linux-musleabihf.tar.gz"
+    sha256 = "c0efa147d4be53ffd70b211bc49791774aef539329ee56873c4dfc6cc25419bd"
+    url = "https://github.com/JuliaBinaryWrappers/Xorg_libXcursor_jll.jl/releases/download/Xorg_libXcursor-v1.2.4+1/Xorg_libXcursor.v1.2.4.armv6l-linux-musleabihf.tar.gz"
 [[Xorg_libXcursor]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "1f0759c41266406d7c3326e8f2ac7c08fc96f43a"
+git-tree-sha1 = "262fdd9095917050940a36d35b426dc2e42067c0"
 libc = "glibc"
 os = "linux"
 
     [[Xorg_libXcursor.download]]
-    sha256 = "cea72a3dccb5df1e622e131323108c92de791003af8cdbfe078677b7c70544ab"
-    url = "https://github.com/JuliaBinaryWrappers/Xorg_libXcursor_jll.jl/releases/download/Xorg_libXcursor-v1.2.4+0/Xorg_libXcursor.v1.2.4.armv7l-linux-gnueabihf.tar.gz"
+    sha256 = "12fd37e43c1aa0ca242fd13b9a9dafe5e83545650a5640127d5f86587f93b63e"
+    url = "https://github.com/JuliaBinaryWrappers/Xorg_libXcursor_jll.jl/releases/download/Xorg_libXcursor-v1.2.4+1/Xorg_libXcursor.v1.2.4.armv7l-linux-gnueabihf.tar.gz"
 [[Xorg_libXcursor]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "78983901fd258c6f95fcb9f67946600c7e7fdde1"
+git-tree-sha1 = "451f9ff36cba5efdb83ce57a27de85a83fc7b244"
 libc = "musl"
 os = "linux"
 
     [[Xorg_libXcursor.download]]
-    sha256 = "5d63b2efe17fd512e1eb8e75ac5fcd7b498e51807795c6c8e67dc55d65528a69"
-    url = "https://github.com/JuliaBinaryWrappers/Xorg_libXcursor_jll.jl/releases/download/Xorg_libXcursor-v1.2.4+0/Xorg_libXcursor.v1.2.4.armv7l-linux-musleabihf.tar.gz"
+    sha256 = "10fa5dd995d722a9c00765d392789349d6657a05c9ff6faca25d8d6444961762"
+    url = "https://github.com/JuliaBinaryWrappers/Xorg_libXcursor_jll.jl/releases/download/Xorg_libXcursor-v1.2.4+1/Xorg_libXcursor.v1.2.4.armv7l-linux-musleabihf.tar.gz"
 [[Xorg_libXcursor]]
 arch = "i686"
-git-tree-sha1 = "a7282fffee2593e400c7a15ae02bff1f417fe4ad"
+git-tree-sha1 = "07dc35cc8eafe881c49948852d0a14ed99198c87"
 libc = "glibc"
 os = "linux"
 
     [[Xorg_libXcursor.download]]
-    sha256 = "dcb9f2fdf4e8d697bcae4589c55d2c7e747e6f58db7cb1e1236d66692d549ab6"
-    url = "https://github.com/JuliaBinaryWrappers/Xorg_libXcursor_jll.jl/releases/download/Xorg_libXcursor-v1.2.4+0/Xorg_libXcursor.v1.2.4.i686-linux-gnu.tar.gz"
+    sha256 = "663e1ff685fb5b3411196fbd6ce2c889e1349d0141a9d6a69342d228e38ca5ff"
+    url = "https://github.com/JuliaBinaryWrappers/Xorg_libXcursor_jll.jl/releases/download/Xorg_libXcursor-v1.2.4+1/Xorg_libXcursor.v1.2.4.i686-linux-gnu.tar.gz"
 [[Xorg_libXcursor]]
 arch = "i686"
-git-tree-sha1 = "c83f29c0c80b8478014dd693b26a33d380148b5a"
+git-tree-sha1 = "a26efa92fa2422d49a2e847e5e3df2bc8edf9074"
 libc = "musl"
 os = "linux"
 
     [[Xorg_libXcursor.download]]
-    sha256 = "af2869270f26d5e834cd9871bd2780dbcabc3009f738764ac0883b220d5ebf70"
-    url = "https://github.com/JuliaBinaryWrappers/Xorg_libXcursor_jll.jl/releases/download/Xorg_libXcursor-v1.2.4+0/Xorg_libXcursor.v1.2.4.i686-linux-musl.tar.gz"
+    sha256 = "0ec7b2c11d75a4aaf486416f3adcb21b1ef10ccac8fa038b4fb4d6bedd9c5d1d"
+    url = "https://github.com/JuliaBinaryWrappers/Xorg_libXcursor_jll.jl/releases/download/Xorg_libXcursor-v1.2.4+1/Xorg_libXcursor.v1.2.4.i686-linux-musl.tar.gz"
 [[Xorg_libXcursor]]
 arch = "powerpc64le"
-git-tree-sha1 = "20838cfd8b08134bcd3890048545ea78d388631a"
+git-tree-sha1 = "46fcf4bd6229226a7ab2561c0957c402de5ae301"
 libc = "glibc"
 os = "linux"
 
     [[Xorg_libXcursor.download]]
-    sha256 = "1f39d975a09bc555d27c91169485c3c284daffc3f5b58dcab8124590b2195cef"
-    url = "https://github.com/JuliaBinaryWrappers/Xorg_libXcursor_jll.jl/releases/download/Xorg_libXcursor-v1.2.4+0/Xorg_libXcursor.v1.2.4.powerpc64le-linux-gnu.tar.gz"
+    sha256 = "19793ea900f01af2e3326941080eac5a2c9262cc98206dc57ea4c99641e77763"
+    url = "https://github.com/JuliaBinaryWrappers/Xorg_libXcursor_jll.jl/releases/download/Xorg_libXcursor-v1.2.4+1/Xorg_libXcursor.v1.2.4.powerpc64le-linux-gnu.tar.gz"
 [[Xorg_libXcursor]]
 arch = "riscv64"
-git-tree-sha1 = "9187192f14386ad43cabbf5a4285e659de437057"
+git-tree-sha1 = "1a673f94ba4b4dd4def92eb207e9df5302c42c48"
 libc = "glibc"
 os = "linux"
 
     [[Xorg_libXcursor.download]]
-    sha256 = "31cc248863425aa0938c2453bf1b5039aa6b10fc197b5e78591caee7c0f77989"
-    url = "https://github.com/JuliaBinaryWrappers/Xorg_libXcursor_jll.jl/releases/download/Xorg_libXcursor-v1.2.4+0/Xorg_libXcursor.v1.2.4.riscv64-linux-gnu.tar.gz"
+    sha256 = "b68082dc9b2f92fdc8b9ba90cea5af8929774ecc49928cec67c08bbcb947a237"
+    url = "https://github.com/JuliaBinaryWrappers/Xorg_libXcursor_jll.jl/releases/download/Xorg_libXcursor-v1.2.4+1/Xorg_libXcursor.v1.2.4.riscv64-linux-gnu.tar.gz"
 [[Xorg_libXcursor]]
 arch = "x86_64"
-git-tree-sha1 = "353f5c4e091a41ba8da5297d1b4d13652aa7f775"
+git-tree-sha1 = "c891bc66fe2d2211ebaa24850e985431cb49a079"
 libc = "glibc"
 os = "linux"
 
     [[Xorg_libXcursor.download]]
-    sha256 = "64ed42914b4ee0fd87e65bebe150f8a98968e184879d0f1932f4e35fe7c0c700"
-    url = "https://github.com/JuliaBinaryWrappers/Xorg_libXcursor_jll.jl/releases/download/Xorg_libXcursor-v1.2.4+0/Xorg_libXcursor.v1.2.4.x86_64-linux-gnu.tar.gz"
+    sha256 = "74151917fe32169da95c74aa7fc5552fcfbeeb4cf9378dab777aaaa5706018ff"
+    url = "https://github.com/JuliaBinaryWrappers/Xorg_libXcursor_jll.jl/releases/download/Xorg_libXcursor-v1.2.4+1/Xorg_libXcursor.v1.2.4.x86_64-linux-gnu.tar.gz"
 [[Xorg_libXcursor]]
 arch = "x86_64"
-git-tree-sha1 = "094637e0686a21d59415b9e3d7b558a60095186b"
+git-tree-sha1 = "f92c0f4dafd617f84d33e7b59dddb07ee0bb3410"
 libc = "musl"
 os = "linux"
 
     [[Xorg_libXcursor.download]]
-    sha256 = "3f1613ab5a878de8b33b33689eb470ee5c8bd3333de03a0a804db3f6a3ad275d"
-    url = "https://github.com/JuliaBinaryWrappers/Xorg_libXcursor_jll.jl/releases/download/Xorg_libXcursor-v1.2.4+0/Xorg_libXcursor.v1.2.4.x86_64-linux-musl.tar.gz"
+    sha256 = "3213d36d092660812733fcf0f39a2a5081b6cc7f78ddaad1ef3a78bd8ba893b2"
+    url = "https://github.com/JuliaBinaryWrappers/Xorg_libXcursor_jll.jl/releases/download/Xorg_libXcursor-v1.2.4+1/Xorg_libXcursor.v1.2.4.x86_64-linux-musl.tar.gz"
 [[Xorg_libXcursor]]
 arch = "x86_64"
-git-tree-sha1 = "115d2eb2832510f4ae114e366bfe031c59f10271"
+git-tree-sha1 = "f6311e091894eea47b8c1c0ea0d7fb756f90f8b3"
 os = "freebsd"
 
     [[Xorg_libXcursor.download]]
-    sha256 = "d637e61741ab6f83fff3785002e7f5287d173ef3e9df42f79679b0929f64368c"
-    url = "https://github.com/JuliaBinaryWrappers/Xorg_libXcursor_jll.jl/releases/download/Xorg_libXcursor-v1.2.4+0/Xorg_libXcursor.v1.2.4.x86_64-unknown-freebsd.tar.gz"
+    sha256 = "07258eb1b5ce45d3426b9a46d85a4a278b2d29e16a3e1aa94028d84655ff98a3"
+    url = "https://github.com/JuliaBinaryWrappers/Xorg_libXcursor_jll.jl/releases/download/Xorg_libXcursor-v1.2.4+1/Xorg_libXcursor.v1.2.4.x86_64-unknown-freebsd.tar.gz"
